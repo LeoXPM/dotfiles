@@ -18,7 +18,7 @@
             "enabled": false
         }
     },
-    "archinstall_language": "English",
+    "archinstall_language": "Spanish",
     "auth_config": {},
     "bootloader_config": {
         "bootloader": "Grub",
@@ -149,6 +149,7 @@
         "fastfetch",
         "feh",
         "ffmpegthumbnailer",
+        "fish",
         "font-manager",
         "gedit",
         "gedit-plugins",
@@ -198,6 +199,8 @@
         "otf-opendyslexic-nerd",
         "otf-overpass-nerd",
         "papirus-icon-theme",
+        "pass",
+        "pass-import",
         "pavucontrol",
         "picom",
         "polkit-gnome",
@@ -234,7 +237,8 @@
         "xdg-user-dirs",
         "xdotool",
         "yt-dlp",
-        "zip"
+        "zip",
+        "zsh"
     ],
     "pacman_config": {
         "color": true,

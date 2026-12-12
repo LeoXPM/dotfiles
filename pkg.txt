@@ -11,6 +11,7 @@ dkms
 fastfetch
 feh
 ffmpegthumbnailer
+fish
 font-manager
 gedit
 gedit-plugins
@@ -24,6 +25,7 @@ gst-plugins-ugly
 gvfs
 imagemagick
 jdupes
+keychain
 kitty
 kitty-shell-integration
 kitty-terminfo
@@ -58,6 +60,8 @@ otf-monaspace-nerd
 otf-opendyslexic-nerd
 otf-overpass-nerd
 papirus-icon-theme
+pass
+pass-import
 pavucontrol
 picom
 polkit-gnome
@@ -94,3 +98,4 @@ xdg-user-dirs
 xdotool
 yt-dlp
 zip
+zsh
