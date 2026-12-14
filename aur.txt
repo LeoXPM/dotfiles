@@ -1,4 +1,5 @@
 brave-bin
+pass-import
 peaclock
 qimgv-light
 slurm

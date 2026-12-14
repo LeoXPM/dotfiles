@@ -14,7 +14,6 @@ ffmpegthumbnailer
 fish
 font-manager
 gedit
-gedit-plugins
 git
 gocryptfs
 gst-libav
@@ -61,7 +60,6 @@ otf-opendyslexic-nerd
 otf-overpass-nerd
 papirus-icon-theme
 pass
-pass-import
 pavucontrol
 picom
 polkit-gnome
